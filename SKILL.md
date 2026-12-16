@@ -18,6 +18,7 @@ PBI とタスクは今回の作業での役割で判断する。次の表は課�
 |---|---|---|
 | Jira | 標準課題 | サブタスク |
 | Linear | Issue | Sub-issue |
+| Azure Boards | Scrum: Product Backlog Item (PBI)<br>Agile: User Story<br>Basic: Issue<br>CMMI: Requirement | Task |
 
 ## タスク着手までの必須確認
 
