@@ -1,4 +1,0 @@
-interface:
-  display_name: "課題駆動ワークフロー"
-  short_description: "課題を調査・分解し、登録済みタスクごとに変更と検証を進める"
-  default_prompt: "$issue-driven-workflow を使い、この課題の調査とタスク分解を行い、依頼範囲の作業をタスク単位で実行・検証してください。"
